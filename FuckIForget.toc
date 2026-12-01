@@ -1,0 +1,23 @@
+## Interface: 16001
+## Title: Fuck!I forget
+## Notes: Weekly quests, cooldowns, raids, pre-raid chains, reputation and the Darkmoon Faire for level 60 characters in WoW Forever.
+## Author: sickGaladrien
+## Version: 1.0.0
+## SavedVariables: FuckIForgetDB
+## SavedVariablesPerCharacter: FuckIForgetCharDB
+## X-License: GPL-3.0
+## X-Credits: reputation quest data from Questie (GPL-3.0) via SousouPath; fonts Inter and Cinzel (SIL OFL 1.1)
+## IconTexture: Interface\Icons\INV_Misc_Note_02
+
+Core\Util.lua
+Core\Locale.lua
+Data\Activities.lua
+Data\RepQuests.lua
+Core\State.lua
+UI\Kit.lua
+UI\Window.lua
+UI\Tracker.lua
+UI\Setup.lua
+UI\Locked.lua
+UI\MinimapButton.lua
+Core\Main.lua
